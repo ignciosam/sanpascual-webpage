@@ -278,22 +278,6 @@
     box-shadow: var(--sp-shadow-sm);
 }
 
-.mayor-card__watermark {
-    position: absolute;
-    right: -70px;
-    bottom: -120px;
-    z-index: 0;
-    opacity: 0.045;
-    pointer-events: none;
-}
-
-.mayor-card__watermark-seal {
-    width: 380px;
-    height: 380px;
-    color: var(--sp-maroon);
-    font-size: 5rem;
-}
-
 .mayor-card__portrait-wrap {
     position: relative;
     min-height: 330px;
@@ -405,48 +389,6 @@
     margin-top: 0.15rem;
     color: var(--sp-muted);
     font-size: 0.68rem;
-}
-
-.mayor-card__seal {
-    display: flex;
-    align-items: center;
-    gap: 0.55rem;
-    flex: 0 0 auto;
-    padding: 0.4rem 0.55rem;
-    border: 1px solid var(--sp-rose-gray);
-    border-radius: 2px;
-    background: var(--sp-cream);
-}
-
-.mayor-card__seal-image {
-    display: inline-flex;
-    width: 40px;
-    height: 40px;
-}
-
-.mayor-card__seal-image .seal-mark {
-    width: 100%;
-    height: 100%;
-    font-size: 0.58rem;
-}
-
-.mayor-card__seal-copy {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.3;
-}
-
-.mayor-card__seal-copy strong {
-    color: var(--sp-maroon);
-    font-size: 0.6rem;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-}
-
-.mayor-card__seal-copy small {
-    color: var(--sp-muted);
-    font-size: 0.6rem;
 }
 
 /* Announcements and events panels */
@@ -1012,6 +954,36 @@
     color: var(--sp-muted);
     font-size: 0.74rem;
     line-height: 1.6;
+}
+
+.facebook-card__embed {
+    max-width: 500px;
+    overflow: hidden;
+    margin: 0 auto 0.8rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-radius: 2px;
+    background: var(--sp-white);
+}
+
+.facebook-card__embed iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    border: 0;
+    background: var(--sp-white);
+}
+
+.facebook-card__embed-fallback {
+    margin: 0;
+    padding: 1rem;
+    color: var(--sp-muted);
+    font-size: 0.74rem;
+    line-height: 1.6;
+}
+
+.facebook-card__embed-fallback a {
+    color: var(--sp-maroon);
+    font-weight: 600;
 }
 
 .facebook-card__url {
@@ -1605,9 +1577,6 @@
     .mayor-card__footer {
         flex-direction: column;
         align-items: flex-start;
-    }
-    .mayor-card__seal {
-        margin-top: 0.2rem;
     }
     .news-item {
         display: block;

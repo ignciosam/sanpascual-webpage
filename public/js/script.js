@@ -335,6 +335,67 @@
     };
 
     /**
+     * Size the Facebook Page Plugin iframes to their card container.
+     *
+     * The plugin renders at the width passed in its URL, so the embed has to
+     * be reloaded when its container changes width (for example, while
+     * resizing the sidebar). The direct page link below each embed remains
+     * available as a fallback when third-party content cannot load.
+     */
+    const initFacebookEmbeds = () => {
+        const frames = selectAll('[data-facebook-embed]');
+
+        if (!frames.length) {
+            return;
+        }
+
+        const buildSource = (frame, width) => {
+            const params = new URLSearchParams({
+                href: frame.dataset.facebookHref,
+                width: String(width),
+                height: frame.dataset.facebookHeight,
+                small_header: frame.dataset.facebookSmallHeader,
+                adapt_container_width: 'true',
+                hide_cover: frame.dataset.facebookHideCover,
+                show_facepile: frame.dataset.facebookShowFacepile,
+            });
+
+            if (frame.dataset.facebookTabs) {
+                params.set('tabs', frame.dataset.facebookTabs);
+            }
+
+            return `https://www.facebook.com/plugins/page.php?${params.toString()}`;
+        };
+
+        const sizeFrame = (frame) => {
+            const container = frame.closest('.facebook-card__embed');
+
+            if (!container) {
+                return;
+            }
+
+            const width = Math.max(180, Math.min(500, Math.round(container.clientWidth)));
+
+            if (frame.dataset.facebookWidth === String(width)) {
+                return;
+            }
+
+            frame.dataset.facebookWidth = String(width);
+            frame.width = String(width);
+            frame.src = buildSource(frame, width);
+        };
+
+        frames.forEach(sizeFrame);
+
+        let resizeTimer;
+
+        window.addEventListener('resize', () => {
+            window.clearTimeout(resizeTimer);
+            resizeTimer = window.setTimeout(() => frames.forEach(sizeFrame), 200);
+        });
+    };
+
+    /**
      * Frontend-only contact form preview. No data is transmitted or stored.
      */
     const initContactForm = () => {
@@ -466,6 +527,7 @@
         initClock();
         initCopyrightYear();
         initWeatherWidget();
+        initFacebookEmbeds();
         initContactForm();
         initUpdateTabs();
         initPageChrome();

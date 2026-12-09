@@ -1,8 +1,4 @@
 <section class="mayor-card" aria-labelledby="mayor-heading">
-    <div class="mayor-card__watermark" aria-hidden="true">
-        <x-seal-mark class="mayor-card__watermark-seal" />
-    </div>
-
     <div class="mayor-card__portrait-wrap">
         <figure class="mayor-card__portrait">
             <x-media-placeholder
@@ -31,16 +27,6 @@
                 <strong>{{ $mayor['name'] }}</strong>
                 <span>{{ $mayor['position'] }}</span>
                 <small>{{ $mayor['office'] }}</small>
-            </div>
-
-            <div class="mayor-card__seal">
-                <span class="mayor-card__seal-image">
-                    <x-seal-mark label="Municipal seal placeholder" />
-                </span>
-                <span class="mayor-card__seal-copy">
-                    <strong>Official seal</strong>
-                    <small>Placeholder</small>
-                </span>
             </div>
         </div>
     </div>

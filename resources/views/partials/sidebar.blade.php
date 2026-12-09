@@ -10,6 +10,8 @@
         'pageTitle' => 'Municipal Facebook page',
         'url' => config('municipality.facebook_page_url'),
         'description' => 'Follow the official Facebook page of the Municipality of San Pascual for announcements and community updates.',
+        'embedMode' => 'page',
+        'embedHeight' => 290,
     ])
 
     @include('components.peso-facebook')

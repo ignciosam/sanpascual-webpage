@@ -143,12 +143,12 @@ Set these values in `.env`, then run `php artisan config:clear` (or `config:cach
 
 ### Facebook pages
 
-The sidebar links directly to the official municipal and PESO Facebook pages:
+The sidebar embeds the official municipal and PESO Facebook pages with the Facebook Page plugin:
 
-- Municipality: <https://www.facebook.com/LGUSanPascual>
-- PESO San Pascual: <https://www.facebook.com/pesosanpascualbatangas>
+- Municipality: <https://www.facebook.com/LGUSanPascual> — Facebook Page embed with the page header and follower count.
+- PESO San Pascual: <https://www.facebook.com/pesosanpascualbatangas> — embedded feed with a compact header.
 
-These URLs are set as defaults in `config/municipality.php` and are displayed directly in the sidebar cards, not hidden behind a generic button. To override them, set the environment values and run `php artisan config:clear`:
+The Facebook pages must be public and not restricted by country or age. These URLs are set as defaults in `config/municipality.php`; the direct page links remain below each embed as a fallback. To override them, set the environment values and run `php artisan config:clear`:
 
 ```dotenv
 FACEBOOK_PAGE_URL=

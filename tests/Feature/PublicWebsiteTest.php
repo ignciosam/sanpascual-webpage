@@ -178,9 +178,26 @@ class PublicWebsiteTest extends TestCase
             ->assertSee('Live weather pending')
             ->assertSee('Municipal Facebook page')
             ->assertSee('PESO Facebook page')
-            ->assertSee('Map placeholder');
+            ->assertSee('Map placeholder')
+            ->assertSee('data-facebook-embed', false)
+            ->assertSee('data-facebook-href="https://www.facebook.com/LGUSanPascual"', false)
+            ->assertSee('data-facebook-href="https://www.facebook.com/pesosanpascualbatangas"', false)
+            ->assertSee('data-facebook-tabs="timeline"', false)
+            ->assertDontSee('Official seal');
 
         $html = $response->getContent();
+
+        $this->assertSame(
+            2,
+            substr_count($html, 'data-facebook-embed'),
+            'The municipal and PESO Facebook embeds should both be present.'
+        );
+
+        $this->assertSame(
+            2,
+            substr_count($html, 'data-facebook-height="380"'),
+            'Both Facebook embeds should use the same iframe height.'
+        );
 
         $this->assertGreaterThanOrEqual(
             2,
