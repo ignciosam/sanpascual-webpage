@@ -1,0 +1,282 @@
+/* ==========================================================================
+   Municipality of San Pascual, Batangas
+   Services styles
+   Loaded only on the Services page.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Services page
+   -------------------------------------------------------------------------- */
+
+.service-features {
+    margin-top: 1.75rem;
+}
+
+.service-feature {
+    width: 100%;
+    padding: 1.25rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-top: 2px solid var(--sp-maroon);
+    border-radius: var(--sp-radius);
+    background: var(--sp-white);
+    box-shadow: var(--sp-shadow-sm);
+}
+
+.service-feature__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 0.8rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-radius: 2px;
+    background: var(--sp-cream);
+    color: var(--sp-maroon);
+    font-size: 0.95rem;
+}
+
+.service-feature h3 {
+    margin: 0 0 0.4rem;
+    color: var(--sp-charcoal);
+    font-family: var(--sp-font-sans);
+    font-size: 0.86rem;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.service-feature p {
+    margin: 0;
+    color: var(--sp-muted);
+    font-size: 0.76rem;
+    line-height: 1.65;
+}
+
+.support-card {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(1.35rem, 2.8vw, 1.8rem);
+    border-radius: var(--sp-radius);
+    background: var(--sp-maroon);
+    color: var(--sp-white);
+    box-shadow: 0 12px 30px rgba(56, 18, 27, 0.16);
+}
+
+.support-card::after {
+    content: '';
+    position: absolute;
+    right: -88px;
+    bottom: -120px;
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.support-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.support-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--sp-white);
+    font-size: 1.05rem;
+}
+
+.support-card .eyebrow {
+    color: rgba(255, 255, 255, 0.66);
+}
+
+.support-card .eyebrow::before {
+    background: var(--sp-accent);
+}
+
+.support-card h2 {
+    margin: 0.45rem 0 0.7rem;
+    color: var(--sp-white);
+    font-size: 1.5rem;
+    line-height: 1.25;
+}
+
+.support-card > p {
+    margin: 0 0 1.1rem;
+    color: rgba(255, 255, 255, 0.73);
+    font-size: 0.81rem;
+    line-height: 1.7;
+}
+
+.support-card__hours {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    margin-bottom: 1.15rem;
+    padding: 0.75rem 0.85rem;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.support-card__hours span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.support-card__hours strong {
+    color: var(--sp-white);
+    font-size: 0.76rem;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.support-card .btn-maroon {
+    border-color: var(--sp-white);
+    background: var(--sp-white);
+    color: var(--sp-maroon);
+}
+
+.support-card .btn-maroon:hover,
+.support-card .btn-maroon:focus {
+    border-color: var(--sp-cream);
+    background: var(--sp-cream);
+    color: var(--sp-maroon-dark);
+}
+
+.directory-shell {
+    margin-top: 2.5rem;
+    overflow: hidden;
+    border: 1px solid var(--sp-rose-gray);
+    border-radius: var(--sp-radius);
+    background: var(--sp-white);
+    box-shadow: var(--sp-shadow-sm);
+}
+
+.directory-shell__header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--sp-rose-gray);
+}
+
+.directory-shell__header h2 {
+    margin: 0.25rem 0 0;
+    font-size: clamp(1.35rem, 2.4vw, 1.65rem);
+}
+
+.directory-shell__status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex: 0 0 auto;
+    padding: 0.35rem 0.6rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-radius: 2px;
+    background: var(--sp-cream);
+    color: var(--sp-muted);
+    font-size: 0.61rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.directory-shell__status i {
+    color: var(--sp-red);
+    font-size: 0.7rem;
+}
+
+.directory-shell__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: clamp(2.25rem, 5vw, 3.5rem) 1.5rem;
+    text-align: center;
+}
+
+.directory-shell__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    margin-bottom: 1rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-radius: 50%;
+    background: var(--sp-cream);
+    color: var(--sp-maroon);
+    font-size: 1.2rem;
+}
+
+.directory-shell__empty h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.4rem;
+}
+
+.directory-shell__empty p {
+    max-width: 590px;
+    margin: 0 0 1.3rem;
+    color: var(--sp-muted);
+    font-size: 0.84rem;
+    line-height: 1.7;
+}
+
+.directory-shell__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.65rem;
+}
+
+/* --------------------------------------------------------------------------
+   2. Services responsive refinements
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 767.98px) {
+    .directory-shell__header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.1rem 1.2rem;
+    }
+    .directory-shell__status {
+        align-self: flex-start;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .support-card {
+        padding: 1.25rem;
+    }
+    .support-card h2 {
+        font-size: 1.35rem;
+    }
+    .directory-shell__empty {
+        padding: 2rem 1.1rem;
+    }
+    .directory-shell__empty h3 {
+        font-size: 1.25rem;
+    }
+    .directory-shell__actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    .directory-shell__actions .btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Municipality of San Pascual, Batangas
+   Event detail styles
+   Loaded only on event detail pages.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Event information box
+   -------------------------------------------------------------------------- */
+
+.article-event-box {
+    margin: 1.4rem 0;
+    padding: 1.1rem 1.2rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-left: 3px solid var(--sp-maroon);
+    border-radius: 2px;
+    background: var(--sp-cream);
+}
+
+.article-event-box h2 {
+    margin: 0 0 0.7rem;
+    font-family: var(--sp-font-sans);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.article-event-box dl {
+    display: grid;
+    gap: 0.45rem;
+    margin: 0;
+}
+
+.article-event-box dl > div {
+    display: grid;
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 0.75rem;
+}
+
+.article-event-box dt {
+    color: var(--sp-muted);
+    font-size: 0.72rem;
+    font-weight: 500;
+}
+
+.article-event-box dd {
+    margin: 0;
+    color: var(--sp-ink-soft);
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   2. Event responsive refinements
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 575.98px) {
+    .article-event-box {
+        padding: 0.95rem 1rem;
+    }
+    .article-event-box dl > div {
+        grid-template-columns: 64px minmax(0, 1fr);
+        gap: 0.5rem;
+    }
+}

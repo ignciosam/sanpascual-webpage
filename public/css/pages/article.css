@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Municipality of San Pascual, Batangas
+   Article and update detail styles
+   Loaded only on news, announcement, and event detail pages.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Shared article layout
+   -------------------------------------------------------------------------- */
+
+.article-shell {
+    overflow: hidden;
+    border: 1px solid var(--sp-rose-gray);
+    border-radius: var(--sp-radius);
+    background: var(--sp-white);
+    box-shadow: var(--sp-shadow-sm);
+}
+
+.article-shell__media {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    border-bottom: 1px solid var(--sp-rose-gray);
+    background: var(--sp-cream);
+}
+
+.article-shell__body {
+    padding: clamp(1.4rem, 3vw, 2.2rem);
+}
+
+.article-shell__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.85rem;
+    color: var(--sp-muted);
+    font-size: 0.68rem;
+    line-height: 1.5;
+}
+
+.article-shell__meta .sample-badge {
+    margin-left: auto;
+}
+
+.article-shell__body > p {
+    margin: 0 0 1rem;
+    color: var(--sp-ink-soft);
+    font-size: 0.91rem;
+    line-height: 1.82;
+}
+
+.article-shell__body > p.article-lead {
+    color: #3d3436;
+    font-family: var(--sp-font-serif);
+    font-size: 1.1rem;
+    line-height: 1.78;
+}
+
+.article-shell__body > p:last-of-type {
+    margin-bottom: 0;
+}
+
+.article-shell__footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.6rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--sp-rose-gray);
+}
+
+/* --------------------------------------------------------------------------
+   2. Article responsive refinements
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 767.98px) {
+    .article-shell__meta .sample-badge {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .article-shell__body {
+        padding: 1.2rem 1rem;
+    }
+    .article-shell__media {
+        aspect-ratio: 4 / 3;
+    }
+}

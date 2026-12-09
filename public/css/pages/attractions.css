@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Municipality of San Pascual, Batangas
+   Attractions styles
+   Loaded only on the Attractions page.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Attraction cards
+   -------------------------------------------------------------------------- */
+
+.attraction-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--sp-rose-gray);
+    border-radius: var(--sp-radius);
+    background: var(--sp-white);
+    box-shadow: var(--sp-shadow-sm);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.attraction-card:hover {
+    border-color: rgba(112, 28, 44, 0.32);
+    box-shadow: 0 10px 24px rgba(56, 18, 27, 0.08);
+}
+
+.attraction-card__media {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    border-bottom: 1px solid var(--sp-rose-gray);
+    background: var(--sp-cream);
+}
+
+.attraction-card:hover .attraction-card__media .media-placeholder__art {
+    transform: scale(1.04);
+}
+
+.attraction-card__badge {
+    position: absolute;
+    top: 0.65rem;
+    left: 0.65rem;
+}
+
+.attraction-card__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.15rem;
+}
+
+.attraction-card__category {
+    margin-bottom: 0.25rem;
+    color: var(--sp-red);
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.attraction-card h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.3rem;
+}
+
+.attraction-card p {
+    margin: 0 0 0.85rem;
+    color: var(--sp-muted);
+    font-size: 0.78rem;
+    line-height: 1.65;
+}
+
+.attraction-card__status {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--sp-line-soft);
+    color: var(--sp-muted);
+    font-size: 0.64rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.attraction-card__status i {
+    color: var(--sp-red);
+    font-size: 0.7rem;
+}

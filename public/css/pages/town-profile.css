@@ -1,0 +1,64 @@
+/* ==========================================================================
+   Municipality of San Pascual, Batangas
+   Town Profile styles
+   Loaded only on the Town Profile page.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Profile information cards
+   -------------------------------------------------------------------------- */
+
+.profile-info-cards {
+    margin-top: 0.25rem;
+}
+
+.info-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 1.2rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-top: 3px solid var(--sp-maroon);
+    border-radius: var(--sp-radius);
+    background: var(--sp-white);
+    box-shadow: var(--sp-shadow-sm);
+}
+
+.info-card__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 0.7rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-radius: 2px;
+    background: var(--sp-cream);
+    color: var(--sp-maroon);
+    font-size: 0.95rem;
+}
+
+.info-card__kicker {
+    color: var(--sp-red);
+    font-size: 0.58rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.info-card__title {
+    margin: 0.15rem 0 0.45rem;
+    font-size: 1.18rem;
+}
+
+.info-card p {
+    margin: 0 0 0.85rem;
+    color: var(--sp-muted);
+    font-size: 0.78rem;
+    line-height: 1.65;
+}
+
+.info-card .pending-label {
+    align-self: flex-start;
+    margin-top: auto;
+}

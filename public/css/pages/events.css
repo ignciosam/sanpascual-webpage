@@ -1,0 +1,69 @@
+/* ==========================================================================
+   Municipality of San Pascual, Batangas
+   Event tab styles
+   Loaded only on the News & Events hub.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Event date badge
+   -------------------------------------------------------------------------- */
+
+.archive-card__date-badge {
+    position: absolute;
+    top: 0.7rem;
+    left: 0.7rem;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    padding: 0.4rem 0.25rem 0.35rem;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 2px;
+    background: rgba(112, 28, 44, 0.94);
+    color: var(--sp-white);
+    line-height: 1;
+    text-align: center;
+    box-shadow: 0 5px 14px rgba(56, 18, 27, 0.22);
+}
+
+.archive-card__date-badge span {
+    font-family: var(--sp-font-serif);
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+.archive-card__date-badge small {
+    margin-top: 0.25rem;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.55rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* --------------------------------------------------------------------------
+   2. Event details
+   -------------------------------------------------------------------------- */
+
+.archive-card__event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0.9rem;
+    margin: 0 0 0.7rem;
+    color: var(--sp-ink-soft);
+    font-size: 0.68rem;
+    line-height: 1.5;
+}
+
+.archive-card__event-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.archive-card__event-meta i {
+    color: var(--sp-accent);
+    font-size: 0.7rem;
+}

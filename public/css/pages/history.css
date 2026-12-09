@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Municipality of San Pascual, Batangas
+   History page styles
+   Loaded only on the History page.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. History divider
+   -------------------------------------------------------------------------- */
+
+.history-divider {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin: 1.7rem 0;
+    color: var(--sp-accent);
+    font-size: 0.9rem;
+}
+
+.history-divider span {
+    height: 1px;
+    flex: 1;
+    background: var(--sp-rose-gray);
+}
+
+/* --------------------------------------------------------------------------
+   2. Historical structure cards
+   -------------------------------------------------------------------------- */
+
+.check-list {
+    margin: 0.8rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.check-list li {
+    display: flex;
+    gap: 0.45rem;
+    align-items: flex-start;
+    padding: 0.35rem 0;
+    color: var(--sp-muted);
+    font-size: 0.76rem;
+    line-height: 1.55;
+}
+
+.check-list i {
+    flex: 0 0 auto;
+    margin-top: 0.05rem;
+    color: var(--sp-maroon);
+}
+
+.mini-structure-card {
+    width: 100%;
+    padding: 1.25rem;
+    border: 1px solid var(--sp-rose-gray);
+    border-top: 2px solid var(--sp-rose-gray);
+    border-radius: var(--sp-radius);
+    background: var(--sp-white);
+}
+
+.mini-structure-card__number {
+    display: block;
+    margin-bottom: 0.55rem;
+    color: var(--sp-accent);
+    font-family: var(--sp-font-serif);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.mini-structure-card h3 {
+    margin: 0 0 0.35rem;
+    color: var(--sp-charcoal);
+    font-family: var(--sp-font-sans);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+.mini-structure-card p {
+    margin: 0;
+    color: var(--sp-muted);
+    font-size: 0.76rem;
+    line-height: 1.6;
+}

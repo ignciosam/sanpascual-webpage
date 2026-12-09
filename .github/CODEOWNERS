@@ -1,0 +1,10 @@
+# Shared layout ownership (LOCKED files)
+#
+# These paths load on every page. Page owners must not merge changes to them
+# without review from the shared-layout owner.
+
+/public/css/layout/ @ignciosam
+/resources/views/partials/header.blade.php @ignciosam
+/resources/views/partials/navbar.blade.php @ignciosam
+/resources/views/partials/mega-menu.blade.php @ignciosam
+/resources/views/partials/footer.blade.php @ignciosam
